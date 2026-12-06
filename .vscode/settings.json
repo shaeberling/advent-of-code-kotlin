@@ -1,0 +1,11 @@
+{
+  "[kotlin]": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2
+  },
+  "kotlin.formatting.formatter": "ktfmt",
+  "kotlin.formatting.ktfmt.style": "google",
+  "kotlin.formatting.ktfmt.indent": 2,
+  "kotlin.formatting.ktfmt.continuationIndent": 2,
+  "kotlin.formatting.ktfmt.maxWidth": 100
+}

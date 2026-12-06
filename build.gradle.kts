@@ -1,6 +1,7 @@
 plugins {
   kotlin("jvm") version "2.1.0" // Use the latest Kotlin version
   application
+  id("com.ncorti.ktfmt.gradle") version "0.29.0"
 }
 
 group = "com.s13g.aoc"
@@ -31,3 +32,7 @@ tasks.test {
   useJUnitPlatform()
 }
 
+
+ktfmt {
+  googleStyle()
+}

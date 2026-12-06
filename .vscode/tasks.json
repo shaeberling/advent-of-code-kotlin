@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile",
+      "type": "shell",
+      "command": "./gradlew classes",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run AoC 2026",
+      "type": "shell",
+      "command": "./gradlew run -q",
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "Format (ktfmt)",
+      "type": "shell",
+      "command": "./gradlew ktfmtFormat -q",
+      "problemMatcher": []
+    }
+  ]
+}

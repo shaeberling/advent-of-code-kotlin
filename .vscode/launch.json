@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "kotlin",
+      "request": "launch",
+      "name": "AoC 2026",
+      "projectRoot": "${workspaceFolder}",
+      "mainClass": "com.s13g.aoc.aoc2026.RunAllAoc2026Kt",
+      "preLaunchTask": "Compile"
+    }
+  ]
+}
