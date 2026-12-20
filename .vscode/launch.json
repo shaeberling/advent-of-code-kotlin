@@ -8,6 +8,7 @@
       "projectRoot": "${workspaceFolder}",
       "mainClass": "com.s13g.aoc.aoc2026.RunAllAoc2026Kt",
       "vmArguments": "-Duser.dir=${workspaceFolder}",
+      "logLevel": "ERROR",
       "preLaunchTask": "Compile",
       "internalConsoleOptions": "openOnSessionStart"
     }
