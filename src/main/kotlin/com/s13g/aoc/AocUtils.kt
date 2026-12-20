@@ -42,7 +42,9 @@ import kotlin.math.pow
 @Throws(IOException::class)
 fun readAsString(file: Path): List<String> {
   return try {
-    ImmutableList.copyOf(file.toFile().readLines())
+    // Resolve against user.dir (not the OS cwd) so the VS Code debugger, which starts the JVM
+    // from "/", works when launched with -Duser.dir=${workspaceFolder}.
+    ImmutableList.copyOf(file.toAbsolutePath().toFile().readLines())
   } catch (e: FileNotFoundException) {
     System.err.println("Cannot read file: ${e.message}")
     emptyList()

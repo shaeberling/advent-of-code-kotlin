@@ -4,8 +4,23 @@
     {
       "label": "Compile",
       "type": "shell",
-      "command": "./gradlew classes",
-      "problemMatcher": []
+      "command": "./gradlew classes -q",
+      "presentation": {
+        "reveal": "silent",
+        "revealProblems": "onProblem"
+      },
+      "problemMatcher": {
+        "owner": "kotlin",
+        "fileLocation": "absolute",
+        "pattern": {
+          "regexp": "^e: file://(.+?):(\\d+):(\\d+) (.*)$",
+          "file": 1,
+          "line": 2,
+          "column": 3,
+          "message": 4
+        },
+        "severity": "error"
+      }
     },
     {
       "label": "Run AoC 2026",
